@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Hunter
+# 👋 kariudo
 
-Vice President of Software Engineering at [Square 9 Softworks](https://github.com/Square9Softworks), based in Connecticut.
+**Hunter Horsman** · Vice President of Software Engineering at [Square 9 Softworks](https://github.com/Square9Softworks), based in Connecticut.
 
 Off the clock I automate my house, flash microcontrollers, and build small tools that scratch one very specific itch. Then I open-source them, because somebody else usually has the same itch.
 
